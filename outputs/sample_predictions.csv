@@ -1,0 +1,4 @@
+ticket,category,confidence,priority,reason,route
+urgent server is down and all users are blocked,Access,0.74,High,"urgent, down, blocked",Auto
+I get an error when opening my email,HR Support,0.81,Medium,error,Auto
+please order a new keyboard for the new joiner,Hardware,0.72,Low,no urgent words,Auto
